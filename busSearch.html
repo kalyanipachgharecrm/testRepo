@@ -1,0 +1,32 @@
+<template>
+  <lightning-card title="Travel Search">
+    <div class="slds-p-around_medium">
+        <!--source-->    
+    
+    <lightning-input
+    label="Source City"
+    value={source}
+    onchange={handleSourceChange}></lightning-input>
+    <!---destination-->
+    <lightning-input
+    label="Desistation City"
+    value={destination}
+    onchange={handleDestinationChange}></lightning-input>
+
+    <!---Date-->
+    <lightning-input
+    type="date"
+    label="Travel Date"
+    value={travelDate}
+    onchange={handleDateChange}></lightning-input>
+
+    <!---Button-->
+    <lightning-button
+    label="Bus search"
+    varient="Brand"
+    onclick={handleSearch}
+    class="slds-m-top_medium"></lightning-button>
+
+</div>
+  </lightning-card>  
+</template>     
